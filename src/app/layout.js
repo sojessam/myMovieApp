@@ -1,4 +1,6 @@
+import Header from "@/components/Header/Header";
 import "./globals.css";
+import "@fortawesome/fontawesome-svg-core/styles.css"
 
 export const metadata = {
   title: "Create Next App",
@@ -9,10 +11,9 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body>
-        <main> 
-        {children}
-        </main>
-        </body>
+        <Header />
+        <main>{children}</main>
+      </body>
     </html>
   );
 }
